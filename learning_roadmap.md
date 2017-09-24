@@ -3,5 +3,5 @@
 ##### __course__  
 
 ##### __tech__  
-- [] python
-- [] tensorflow
+- [ ] python
+- [ ] tensorflow
