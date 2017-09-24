@@ -7,3 +7,4 @@
 - [ ] python
 - [ ] tensorflow
 - [ ] R
+- [ ] PostgreSQL
