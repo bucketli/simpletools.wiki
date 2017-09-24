@@ -6,3 +6,4 @@
 ##### __tech__  
 - [ ] python
 - [ ] tensorflow
+- [ ] R
